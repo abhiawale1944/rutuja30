@@ -3,7 +3,7 @@ pipeline {
 
     stages {
       
-        stage('Build the application') {
+        stage('Building the application') {
             steps {
                 echo 'Building the project...'
             }
