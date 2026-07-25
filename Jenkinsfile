@@ -9,7 +9,7 @@ pipeline {
             }
         }
 
-        stage('Test the application') {
+        stage('Testing the application') {
             steps {
                 echo 'Running tests...'
             }
